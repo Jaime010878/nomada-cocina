@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nómada Cocina · Cocina fusión peruana, colombiana e internacional</title>
+<meta name="description" content="Cocina fusión peruana, colombiana e internacional. Carnes y pescados. Pide por WhatsApp.">
+<style>
+  :root{--bg:#14210f;--panel:#1e2f18;--oro:#d4b56a;--crema:#f3ecd8;--suave:#bdb9a4}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--crema);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+  h1,h2,.plato{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+  section,header,footer{padding:64px 22px;text-align:center}
+  .caja{max-width:920px;margin:0 auto}
+  header{min-height:88vh;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(ellipse at 50% 30%,#3b4a1f 0,transparent 65%),var(--bg)}
+  .etiqueta{color:var(--oro);text-transform:uppercase;letter-spacing:.28em;font-size:.75rem}
+  h1{font-size:clamp(3.2rem,14vw,6.5rem);line-height:1.02;font-style:italic;margin:18px 0}
+  h2{font-size:clamp(2rem,7vw,2.8rem);margin:8px 0 28px}
+  .lema{color:var(--suave);max-width:30rem;margin:0 auto 32px}
+  .boton{display:inline-block;background:var(--oro);color:var(--bg);text-decoration:none;font-weight:600;
+    padding:14px 30px;border-radius:40px;margin:6px}
+  .boton.borde{background:none;color:var(--oro);border:1px solid var(--oro)}
+  .rejilla{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .tarjeta{background:var(--panel);border:1px solid #d4b56a33;border-radius:14px;padding:28px 20px}
+  .tarjeta h3{color:var(--oro);text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;margin-bottom:14px}
+  .plato{font-size:1.12rem;list-style:none}
+  .plato li+li{margin-top:8px}
+  footer{border-top:1px solid #d4b56a33;color:var(--suave)}
+  .flota{position:fixed;right:16px;bottom:16px;background:#25d366;color:#08250f;box-shadow:0 6px 20px #0008;margin:0}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <p class="etiqueta">Perú · Colombia · El mundo</p>
+    <h1>Nómada<br>Cocina</h1>
+    <p class="lema"><strong style="display:block;color:var(--crema);font-size:1.35rem;margin-bottom:8px">Tu evento, nuestra cocina.</strong>Catering de cocina fusión para empresas, fiestas y celebraciones.</p>
+    <a class="boton" href="#menu">Cena del 31</a>
+    <a class="boton borde" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20cotizar%20un%20evento%20con%20N%C3%B3mada%20Cocina">Cotizar mi evento</a>
+  </div>
+</header>
+
+<section id="eventos">
+  <div class="caja">
+    <p class="etiqueta">Eventos y catering</p>
+    <h2>Nos encargamos de la mesa</h2>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>Corporativos</h3><p>Reuniones, lanzamientos y celebraciones de empresa.</p></div>
+      <div class="tarjeta"><h3>Fiestas</h3><p>Cumpleaños, aniversarios y encuentros en familia.</p></div>
+      <div class="tarjeta"><h3>Festividades</h3><p>Navidad, Año Nuevo y fechas especiales.</p></div>
+    </div>
+    <p style="margin:30px 0 14px">Cuéntanos la fecha, cuántas personas son y qué se te antoja.</p>
+    <a class="boton" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20cotizar%20un%20evento.%20Fecha%3A%20%20Personas%3A%20">Cotizar mi evento</a>
+  </div>
+</section>
+
+<section>
+  <div class="caja">
+    <p class="etiqueta">Lo que cocinamos</p>
+    <h2>Tres raíces, una mesa</h2>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>Peruana</h3><p>El carácter del ají y la frescura del limón.</p></div>
+      <div class="tarjeta"><h3>Colombiana</h3><p>La sazón de casa, con todo su calor.</p></div>
+      <div class="tarjeta"><h3>Internacional</h3><p>Ideas de otras cocinas, a nuestra manera.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="opiniones">
+  <div class="caja">
+    <p class="etiqueta">Cena del 24 de diciembre</p>
+    <h2>Lo que dicen de nosotros</h2>
+    <div class="rejilla" style="align-items:start">
+      <img src="opinion-1.jpg" alt="Mensaje de un cliente: todo estuvo espectacular, carnes y acompañamientos perfectos, ensaladas de ensueño y postres fabulosos" style="width:100%;max-width:420px;justify-self:center;border-radius:14px">
+      <img src="opinion-2.jpg" alt="Mensaje de un cliente: la cena estuvo muy rica; recomienda picar más la ensalada; todo delicioso y todos llevaron tu contacto" style="width:100%;max-width:420px;justify-self:center;border-radius:14px">
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="caja">
+    <p class="etiqueta">Cena de Año Nuevo · 31 de diciembre</p>
+    <h2>El Menú</h2>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>Plato fuerte</h3><ul class="plato">
+        <li>Pernil de cerdo en salsa de uchuvas</li><li>Lomo de res en salsa de queso azul</li><li>Filete de salmón</li></ul></div>
+      <div class="tarjeta"><h3>Acompañamiento</h3><ul class="plato">
+        <li>Papas rústicas al horno con romero</li><li>Wild rice</li></ul></div>
+      <div class="tarjeta"><h3>Ensalada</h3><ul class="plato">
+        <li>Rúgula con fresas, tomates cherry, pecanas y queso feta</li><li>Ensalada rusa</li></ul></div>
+      <div class="tarjeta"><h3>Postre</h3><ul class="plato">
+        <li>Mousse de chocolate</li><li>Cheesecake de frutos rojos</li></ul></div>
+    </div>
+    <p style="margin:30px 0 14px;color:var(--oro)">Cupos limitados</p>
+    <a class="boton" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20reservar%20la%20cena%20de%20A%C3%B1o%20Nuevo">Reservar por WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p class="etiqueta">Nómada Cocina</p>
+  <p>WhatsApp 302 584 4780</p>
+</footer>
+
+<a class="boton flota" href="https://wa.me/573025844780?text=Hola%20N%C3%B3mada%20Cocina">WhatsApp</a>
+</body>
+</html>
