@@ -3,48 +3,97 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nómada Cocina · Cocina fusión peruana, colombiana e internacional</title>
-<meta name="description" content="Cocina fusión peruana, colombiana e internacional. Carnes y pescados. Pide por WhatsApp.">
+<title>Nómada Cocina · Catering de autor en Bogotá</title>
+<meta name="description" content="Catering de cocina fusión del chef Jaime Andrés Castilla. Eventos corporativos, fiestas y festividades en Bogotá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Montserrat:wght@300;500&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#14210f;--panel:#1e2f18;--oro:#d4b56a;--crema:#f3ecd8;--suave:#bdb9a4}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--crema);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
-  h1,h2,.plato{font-family:Georgia,"Times New Roman",serif;font-weight:400}
-  section,header,footer{padding:64px 22px;text-align:center}
-  .caja{max-width:920px;margin:0 auto}
-  header{min-height:88vh;display:flex;align-items:center;justify-content:center;
-    background:radial-gradient(ellipse at 50% 30%,#3b4a1f 0,transparent 65%),var(--bg)}
-  .etiqueta{color:var(--oro);text-transform:uppercase;letter-spacing:.28em;font-size:.75rem}
-  h1{font-size:clamp(3.2rem,14vw,6.5rem);line-height:1.02;font-style:italic;margin:18px 0}
-  h2{font-size:clamp(2rem,7vw,2.8rem);margin:8px 0 28px}
-  .lema{color:var(--suave);max-width:30rem;margin:0 auto 32px}
-  .boton{display:inline-block;background:var(--oro);color:var(--bg);text-decoration:none;font-weight:600;
-    padding:14px 30px;border-radius:40px;margin:6px}
-  .boton.borde{background:none;color:var(--oro);border:1px solid var(--oro)}
-  .rejilla{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
-  .tarjeta{background:var(--panel);border:1px solid #d4b56a33;border-radius:14px;padding:28px 20px}
-  .tarjeta h3{color:var(--oro);text-transform:uppercase;letter-spacing:.2em;font-size:.8rem;margin-bottom:14px}
-  .plato{font-size:1.12rem;list-style:none}
-  .plato li+li{margin-top:8px}
-  footer{border-top:1px solid #d4b56a33;color:var(--suave)}
-  .flota{position:fixed;right:16px;bottom:16px;background:#25d366;color:#08250f;box-shadow:0 6px 20px #0008;margin:0}
+:root{--bg:#0d0f0b;--panel:#161a12;--oro:#cfae68;--crema:#f4eee0;--suave:#aaa693}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--crema);font:300 17px/1.7 Montserrat,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,.plato,blockquote{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400}
+h1{font-size:clamp(3.6rem,15vw,8rem);line-height:.95;margin:22px 0}
+h2{font-size:clamp(2.3rem,8vw,3.8rem);line-height:1.1;margin:10px 0 30px}
+nav{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;justify-content:center;gap:22px;padding:14px 10px;background:#0d0f0bcc;backdrop-filter:blur(10px)}
+nav a{color:var(--crema);text-decoration:none;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+section,footer{padding:96px 22px;text-align:center;position:relative}
+.caja{max-width:960px;margin:0 auto}
+.etiqueta{color:var(--oro);text-transform:uppercase;letter-spacing:.34em;font-size:.7rem;font-weight:500}
+.banda{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 22px;min-height:460px}
+.banda.portada{min-height:min(100vh,860px)}
+.banda .fondo{position:absolute;inset:-18% 0;background:center/cover no-repeat;will-change:transform}
+.banda::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d0f0bb3,#0d0f0b8c 45%,var(--bg))}
+.banda>div:last-child{position:relative;z-index:1}
+blockquote{font-size:clamp(2.2rem,8vw,4.2rem);font-style:italic;line-height:1.2;text-shadow:0 3px 20px #000}
+.lema{font-size:1.05rem;max-width:32rem;margin:0 auto 34px;text-shadow:0 2px 12px #000}
+.lema strong{display:block;color:var(--oro);font:italic 500 1.9rem/1.3 "Cormorant Garamond",Georgia,serif;margin-bottom:10px}
+.boton{display:inline-block;background:var(--oro);color:#14130c;text-decoration:none;font-weight:500;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:16px 30px;margin:6px;border:1px solid var(--oro);transition:transform .25s,box-shadow .25s}
+.boton:hover{transform:translateY(-3px);box-shadow:0 10px 30px #cfae6855}
+.boton.borde{background:none;color:var(--oro)}
+.rejilla{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tarjeta{background:var(--panel);border:1px solid #cfae6833;padding:34px 22px;transition:transform .35s,border-color .35s}
+.tarjeta:hover{transform:translateY(-6px);border-color:var(--oro)}
+.tarjeta h3{color:var(--oro);text-transform:uppercase;letter-spacing:.22em;font-size:.75rem;font-weight:500;margin-bottom:14px}
+.plato{font-size:1.3rem;line-height:1.45;list-style:none}
+.plato li+li{margin-top:12px}
+.cifra{font:italic 5.5rem/1 "Cormorant Garamond",Georgia,serif;color:var(--oro)}
+.historia{max-width:38rem;margin:0 auto 40px}
+footer{border-top:1px solid #cfae6833;color:var(--suave)}
+.flota{position:fixed;right:16px;bottom:16px;z-index:6;background:#25d366;border-color:#25d366;border-radius:40px;margin:0;box-shadow:0 6px 20px #000a}
+.js .ver{opacity:0;transform:translateY(40px);transition:opacity .9s,transform .9s}
+.js .ver.visto{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .ver{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.portada h1{position:relative;padding:0 .12em;background:linear-gradient(105deg,#f4eee0 40%,#ffd97a 50%,#f4eee0 60%) 100% 0/300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 18px #000a);animation:llega 1.2s cubic-bezier(.2,.9,.25,1) .3s both,brillo 3.5s ease-in-out 1.6s infinite}
+.portada h1::after{content:"";position:absolute;left:50%;top:50%;width:1em;height:1em;margin:-.5em;border:2px solid var(--oro);border-radius:50%;opacity:0;pointer-events:none;animation:onda .9s ease-out 1.05s}
+.portada>div:last-child{animation:golpe .45s 1.05s}
+@keyframes llega{0%{opacity:0;transform:scale(3.4);filter:blur(22px)}60%{opacity:1;transform:scale(.9);filter:blur(0) drop-shadow(0 0 45px #ffd97a)}78%{transform:scale(1.06)}100%{opacity:1;transform:scale(1);filter:drop-shadow(0 6px 18px #000a)}}
+@keyframes onda{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(9)}}
+@keyframes golpe{20%{translate:0 9px}45%{translate:0 -6px}70%{translate:0 3px}}
+@keyframes brillo{0%{background-position:100% 0}55%,100%{background-position:0 0}}
+@media (prefers-reduced-motion:reduce){.portada h1,.portada h1::after,.portada>div:last-child{animation:none}}
+
+.sello{display:block;width:170px;margin:0 auto 26px;fill:var(--oro)}
+.sello circle{fill:none;stroke:var(--oro);stroke-width:1}
+.sello text{font:500 11px Montserrat,sans-serif;letter-spacing:.12em}
+.sello .ini{font:italic 500 44px "Cormorant Garamond",Georgia,serif;letter-spacing:0}
+.sello .giro{transform-origin:100px 100px;animation:girar 30s linear infinite}
+@keyframes girar{to{transform:rotate(360deg)}}
+.ruta{height:110px;width:2px;margin:0 auto;position:relative;background:repeating-linear-gradient(var(--oro) 0 6px,transparent 6px 14px)}
+.ruta::after{content:"";position:absolute;left:-4px;width:10px;height:10px;border-radius:50%;background:var(--oro);box-shadow:0 0 14px var(--oro);animation:viaje 2.6s ease-in-out infinite}
+@keyframes viaje{from{top:0}to{top:100px}}
+@media (prefers-reduced-motion:reduce){.sello .giro,.ruta::after{animation:none}}
 </style>
 </head>
 <body>
-
-<header>
-  <div>
-    <p class="etiqueta">Perú · Colombia · El mundo</p>
-    <h1>Nómada<br>Cocina</h1>
-    <p class="lema"><strong style="display:block;color:var(--crema);font-size:1.35rem;margin-bottom:8px">Tu evento, nuestra cocina.</strong>Catering de cocina fusión para empresas, fiestas y celebraciones.</p>
-    <a class="boton" href="#menu">Cena del 31</a>
-    <a class="boton borde" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20cotizar%20un%20evento%20con%20N%C3%B3mada%20Cocina">Cotizar mi evento</a>
+<script>document.body.classList.add('js')</script>
+<nav><a href="#chef">El chef</a><a href="#eventos">Eventos</a><a href="#menu">Menú 31</a></nav>
+<div class="banda portada"><div class="fondo" style="background-image:url(portada.jpg)"></div><div class="ver"><p class="etiqueta">Perú · Colombia · El mundo</p><h1><em>Nómada</em><br>Cocina</h1>
+<p class="lema"><strong>Cocina con alma, vida con sabor.</strong>Catering de cocina fusión para empresas, fiestas y celebraciones.</p>
+<a class="boton" href="#menu">Cena del 31</a><a class="boton borde" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20cotizar%20un%20evento">Cotizar mi evento</a></div></div>
+<section id="chef">
+  <div class="caja ver">
+    <svg class="sello" viewBox="0 0 200 200" role="img" aria-label="Sello de Jaime Andrés: cocina con alma">
+<g class="giro"><path id="aro" d="M100 22a78 78 0 1 1-.1 0" fill="none"/><text><textPath href="#aro" textLength="486">COCINA CON ALMA · VIDA CON SABOR · </textPath></text></g>
+<circle cx="100" cy="100" r="95"/><circle cx="100" cy="100" r="64"/>
+<path class="aguja" d="M100 40l9 30h-18zM100 160l-7-25h14zM40 100l25-7v14zM160 100l-25 7V93z"/>
+<text class="ini" x="100" y="115" text-anchor="middle">JA</text></svg>
+    <p class="etiqueta">El cocinero detrás de Nómada</p>
+    <h2>Jaime Andrés Castilla</h2>
+    <p class="cifra">10+</p><p class="etiqueta" style="margin-bottom:30px">años de cocina</p>
+    <p class="historia">Cocinero, panadero y pastelero, formado en la escuela Mariano Moreno. He cocinado en hoteles y restaurantes, y he levantado mis propios proyectos. Hoy reúno todo ese camino en Nómada Cocina.</p>
+    <div class="rejilla">
+      <div class="tarjeta"><h3>Hoteles y restaurantes</h3><p>El oficio, el ritmo y la exigencia de la cocina profesional.</p></div>
+      <div class="tarjeta"><h3>Catering propio</h3><p>Eventos pensados y servidos de principio a fin.</p></div>
+      <div class="tarjeta"><h3>Sándwiches</h3><p>Mi propio negocio: producto, sabor y trato directo con la gente.</p></div>
+    </div>
   </div>
-</header>
-
+</section>
+<div class="banda "><div class="fondo" style="background-image:url(pernil.jpg)"></div><div class="ver"><blockquote>Tu evento,<br>nuestra cocina.</blockquote></div></div>
+<div class="ruta" aria-hidden="true"></div>
 <section id="eventos">
-  <div class="caja">
+  <div class="caja ver">
     <p class="etiqueta">Eventos y catering</p>
     <h2>Nos encargamos de la mesa</h2>
     <div class="rejilla">
@@ -56,9 +105,8 @@
     <a class="boton" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20cotizar%20un%20evento.%20Fecha%3A%20%20Personas%3A%20">Cotizar mi evento</a>
   </div>
 </section>
-
-<section>
-  <div class="caja">
+<section id="cocinas">
+  <div class="caja ver">
     <p class="etiqueta">Lo que cocinamos</p>
     <h2>Tres raíces, una mesa</h2>
     <div class="rejilla">
@@ -68,20 +116,10 @@
     </div>
   </div>
 </section>
-
-<section id="opiniones">
-  <div class="caja">
-    <p class="etiqueta">Cena del 24 de diciembre</p>
-    <h2>Lo que dicen de nosotros</h2>
-    <div class="rejilla" style="align-items:start">
-      <img src="opinion-1.jpg" alt="Mensaje de un cliente: todo estuvo espectacular, carnes y acompañamientos perfectos, ensaladas de ensueño y postres fabulosos" style="width:100%;max-width:420px;justify-self:center;border-radius:14px">
-      <img src="opinion-2.jpg" alt="Mensaje de un cliente: la cena estuvo muy rica; recomienda picar más la ensalada; todo delicioso y todos llevaron tu contacto" style="width:100%;max-width:420px;justify-self:center;border-radius:14px">
-    </div>
-  </div>
-</section>
-
+<div class="banda "><div class="fondo" style="background-image:url(lomo.jpg)"></div><div class="ver"><blockquote>Sabores que viajan.</blockquote></div></div>
+<div class="ruta" aria-hidden="true"></div>
 <section id="menu">
-  <div class="caja">
+  <div class="caja ver">
     <p class="etiqueta">Cena de Año Nuevo · 31 de diciembre</p>
     <h2>Menú del 31</h2>
     <div class="rejilla">
@@ -98,12 +136,31 @@
     <a class="boton" href="https://wa.me/573025844780?text=Hola%2C%20quiero%20reservar%20la%20cena%20del%2031">Reservar por WhatsApp</a>
   </div>
 </section>
-
-<footer>
-  <p class="etiqueta">Nómada Cocina</p>
-  <p>WhatsApp 302 584 4780</p>
-</footer>
-
+<div class="ruta" aria-hidden="true"></div>
+<section id="opiniones">
+  <div class="caja ver">
+    <p class="etiqueta">Cena del 24 de diciembre</p>
+    <h2>Lo que dicen de nosotros</h2>
+    <div class="rejilla" style="align-items:start">
+      <img src="opinion-1.jpg" alt="Mensaje de un cliente: todo estuvo espectacular, carnes y acompañamientos perfectos, ensaladas de ensueño y postres fabulosos" style="width:100%;max-width:420px;justify-self:center;border-radius:14px">
+      <img src="opinion-2.jpg" alt="Mensaje de un cliente: la cena estuvo muy rica; recomienda picar más la ensalada; todo delicioso y todos llevaron tu contacto" style="width:100%;max-width:420px;justify-self:center;border-radius:14px">
+    </div>
+  </div>
+</section>
+<footer><svg class="sello" viewBox="0 0 200 200" role="img" aria-label="Sello de Jaime Andrés: cocina con alma">
+<g class="giro"><path id="aro2" d="M100 22a78 78 0 1 1-.1 0" fill="none"/><text><textPath href="#aro2" textLength="486">COCINA CON ALMA · VIDA CON SABOR · </textPath></text></g>
+<circle cx="100" cy="100" r="95"/><circle cx="100" cy="100" r="64"/>
+<path class="aguja" d="M100 40l9 30h-18zM100 160l-7-25h14zM40 100l25-7v14zM160 100l-25 7V93z"/>
+<text class="ini" x="100" y="115" text-anchor="middle">JA</text></svg><p class="etiqueta">Nómada Cocina · Bogotá</p><p>Tu evento, nuestra cocina · WhatsApp 302 584 4780</p></footer>
 <a class="boton flota" href="https://wa.me/573025844780?text=Hola%20N%C3%B3mada%20Cocina">WhatsApp</a>
+<script>
+const o=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('visto');o.unobserve(x.target)}}),{threshold:.08});
+document.querySelectorAll('.ver').forEach(e=>o.observe(e));
+const f=[...document.querySelectorAll('.fondo')];
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let t=false;const m=()=>{f.forEach(e=>{const r=e.parentNode.getBoundingClientRect();e.style.transform=`translateY(${(r.top+r.height/2-innerHeight/2)*-.12}px)`});t=false};
+  addEventListener('scroll',()=>{if(!t){t=true;requestAnimationFrame(m)}},{passive:true});m();
+}
+</script>
 </body>
 </html>
